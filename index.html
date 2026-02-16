@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KODO | Streetwear Anime Concept</title>
+    <style>
+        :root {
+            --bg-color: #0a0a0a;
+            --accent-red: #e63946;
+            --accent-blue: #0047ab;
+            --text-light: #f1f1f1;
+            --gray: #888;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+        body { background-color: var(--bg-color); color: var(--text-light); line-height: 1.6; }
+
+        /* Header */
+        header { padding: 2rem; text-align: center; border-bottom: 1px solid #222; }
+        .logo { font-size: 2.5rem; font-weight: 900; letter-spacing: 8px; color: var(--accent-red); }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1552061081-998371c31975?q=80&w=2070') center/cover;
+            padding: 20px;
+        }
+
+        .hero h1 { font-size: 3.5rem; text-transform: uppercase; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; color: var(--gray); max-width: 600px; margin-bottom: 2rem; }
+
+        /* Buttons */
+        .cta-button {
+            background-color: var(--accent-red);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+            border: 2px solid var(--accent-red);
+        }
+
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--accent-red);
+        }
+
+        /* Features */
+        .features { padding: 5rem 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+        .feature-card { background: #111; padding: 2rem; border-left: 4px solid var(--accent-blue); }
+        .feature-card h3 { margin-bottom: 1rem; color: var(--accent-blue); }
+
+        /* Products Preview */
+        .collection { padding: 5rem 2rem; text-align: center; }
+        .grid-products { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 3rem; }
+        .product-item { background: #1a1a1a; padding: 10px; border-radius: 4px; }
+        .product-img { width: 100%; height: 300px; background: #333; margin-bottom: 10px; display: flex; align-items: center; justify-content: center; color: #555; }
+
+        footer { padding: 3rem; text-align: center; color: var(--gray); border-top: 1px solid #222; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">KODO</div>
+    </header>
+
+    <section class="hero">
+        <h1>VISTA SUA JORNADA</h1>
+        <p>Inspirada na essência dos animes. Criada para o cenário urbano. Coleções limitadas que carregam o peso do seu destino.</p>
+        <a href="#colecao" class="cta-button">Ver Coleção [Despertar]</a>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>Arte Autoral</h3>
+            <p>Nada de cópias. Designs exclusivos criados do zero com inspiração filosófica oriental.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Streetwear Raiz</h3>
+            <p>Modelagem moderna, tecidos de alta qualidade e o caimento perfeito para o dia a dia.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Exclusividade</h3>
+            <p>Edições numeradas. Quando o estoque acaba, a arte entra para a história.</p>
+        </div>
+    </section>
+
+    <section class="collection" id="colecao">
+        <h2>COLEÇÃO ATUAL: DESPERTAR</h2>
+        <div class="grid-products">
+            <div class="product-item">
+                <div class="product-img">MOCKUP CAMISETA 01</div>
+                <p>KODO "Ascensão" - R$ 149,90</p>
+            </div>
+            <div class="product-item">
+                <div class="product-img">MOCKUP CAMISETA 02</div>
+                <p>KODO "Destino" - R$ 149,90</p>
+            </div>
+            <div class="product-item">
+                <div class="product-img">MOCKUP CAMISETA 03</div>
+                <p>KODO "Promessa" - R$ 149,90</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 KODO - Todos os direitos reservados. Projeto KODO.</p>
+    </footer>
+
+</body>
+</html>
